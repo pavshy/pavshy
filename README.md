@@ -1,5 +1,5 @@
-# 💫 About Me:
-Hello, I'm pavshy👋<br><br>I'm begginer in cybersecurity and coding, but I have ambitions!📈<br><br>Currently I'm learning Python, pentest software, and social engineering🗃️<br><br>Here I'll be posting my personal pentest programs for ethical hacking!📠<br><br>Bye🚬
+#  About Me: Sometimes I dream of saving a world, saving everyone from invisible hand
+
 
 
 # 💻 Tech Stack:
